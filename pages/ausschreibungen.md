@@ -11,13 +11,13 @@ Aktuelle Ausschreibungen für Turniere und Veranstaltungen.
 
 *Ausschreibungen für offene Turniere, an denen Gäste teilnehmen können.*
 
-[10. Dr.-Michael-Schmidt-Gedenkturnier](/files/ausschreibungen/Ausschreibung%2010.Dr-M-Schmidt-Gedenkturnier.pdf)
+[Ausschreibung Weihnachtsblitz 18.12.2026](</files/ausschreibungen/20261125 Ausschreibung Weihnachtsblitz.pdf>)  
+
+[Ausschreibung Skatturnier zum Jahresabschluss 30.12.2026](</files/ausschreibungen/20261129 Ausschreibung Skatturnier.pdf>)  
 
 Siehe auch: [Vereinsturniere](vereinsturniere.md)
 
 ## Jugendturniere
-
-[4. Jugend-Stefan-Glasewald-Gedenkturnier](/files/ausschreibungen/Ausschreibung%204.Jugend-S-Glasewald-Gedenkturnier.pdf)
 
 [Ausschreibung Jugend Herbstmeisterschaft 2026](</files/ausschreibungen/20260817_Ausschreibung_Herbst-Jugend-2026.pdf>)
 
@@ -31,6 +31,8 @@ Siehe auch: [Vereinsturniere](vereinsturniere.md)
 
 ## Vorherige Turniere
 
+- [10. Dr.-Michael-Schmidt-Gedenkturnier 11.10.2026](/files/ausschreibungen/Ausschreibung%2010.Dr-M-Schmidt-Gedenkturnier.pdf)
+- [4. Jugend-Stefan-Glasewald-Gedenkturnier 10.10.2026](/files/ausschreibungen/Ausschreibung%204.Jugend-S-Glasewald-Gedenkturnier.pdf)
 - [12. Striesener Vereinspokal 12.07.2026](</files/ausschreibungen/2026-Ausschreibung-Vereinspokal.pdf>)
 - [9. Dr-Michael-Schmidt-Gedenkturnier am Sonntag, 19.10.2025](</files/ausschreibungen/Ausschreibung_9.Dr-M-Schmidt-Gedenkturnier.pdf>)
 - [3. Jugend-Stefan-Glasewald-Gedenkturnier am Sonnabend, 18.10.2025](</files/ausschreibungen/Ausschreibung_3.Jugend-S-Glasewald-Gedenkturnier.pdf>)
