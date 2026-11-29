@@ -12,18 +12,22 @@ Hier finden Sie Informationen zu unseren regelmäßigen Freitagsturnieren.
 ### Vereinsmeisterschaft 2026/2027
 
 [Ausschreibung](/files/ausschreibungen/20260820%20VM%202026-2027%20Ausschreibung.pdf)  
+[aktueller Tabellenstand](/files/turniertabellen/2026-2027/VM%202026-2027%20Kreuztabelle.pdf)
 
 ### VM Schnellschach 2026/2027
 
 [Ausschreibung](/files/ausschreibungen/20260814%20VMS%202026-2027%20Ausschreibung.pdf)  
+[aktueller Tabellenstand](/files/turniertabellen/2026-2027/VMS%202026-2027%20Kreuztabelle.pdf)
 
 ### VM Blitz 2026/2027
 
 [Ausschreibung](/files/ausschreibungen/20260814%20VMB%202026-2027%20Ausschreibung.pdf)  
+[aktueller Tabellenstand](/files/turniertabellen/2026-2027/VMB%202026-2027%20Kreuztabelle.pdf)
 
 ### Pokalblitz 2026/2027
 
 [Ausschreibung](/files/ausschreibungen/20260814%20PB%202026-2027%20Ausschreibung.pdf)  
+[offene Wertung](/files/turniertabellen/2026-2027/Pokalblitz%202026-2027%20Wertung%20offen.pdf) & [vereinsinterne Wertung](/files/turniertabellen/2026-2027/Pokalblitz%202026-2027%20Wertung%20intern.pdf)
 
 <!-- Archiv/Endstände -->
 ## Vergangene Turniere
