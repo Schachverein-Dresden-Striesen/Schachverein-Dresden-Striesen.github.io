@@ -35,6 +35,8 @@ Hier spielen unsere Jugendmannschaften in der aktuellen Saison:
 
 [**Übersicht aller Mannschaften 2026/27**](https://svs-schach.liga.nu/cgi-bin/WebObjects/nuLigaSCHACHDE.woa/wa/clubTeams?club=10109)
 
+Die [**U10 Bezirksliga Dresden**](https://loebauer-sv.de/jsbs-bl-u10-dresden-2026-27.html) wird extern verwaltet.
+
 *Für Informationen zu den jeweiligen Mannschaftsleitern wenden Sie sich bitte an den Verein.*
 
 ### Deutsche Vereinsmeisterschaften
