@@ -23,6 +23,12 @@ Historische Dokumente und Erinnerungen aus der langen Vereinsgeschichte.
 
 Ergebnisse älterer Jugendturniere auf chess-results.com:
 
+### Saison 2026/27
+
+| Turnier | Zeitraum | Ergebnisse |
+|---------|----------|------------|
+| Offene Jugend-Stadtmeisterschaft Dresden | 22.08. – 23.08.2026 | 5 Runden für die Jahrgänge **2007 und jünger** im Festsaal Rathaus Dresden. Ergebnisse: [U8–U10](https://s3.chess-results.com/tnr1478737.aspx?lan=0&art=1&SNode=S0), [U12](https://s3.chess-results.com/tnr1478747.aspx?lan=0&art=1&SNode=S0), [U14](https://s2.chess-results.com/tnr1478750.aspx?lan=0&art=1&SNode=S0), [U16–U20](https://s3.chess-results.com/tnr1478755.aspx?lan=0&art=1&SNode=S0) |
+
 ### Saison 2024/25
 
 | Turnier | Zeitraum | Ergebnisse |
