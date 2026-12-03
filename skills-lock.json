@@ -34,7 +34,7 @@
       "commit": "a06ba06d11f41b996f8c246e2a452e1bf3a17950",
       "sourceType": "github",
       "skillPath": "skills/convert-plaintext-to-md/SKILL.md",
-      "computedHash": "7d7d3d866355de95f46b7ebb45934668ab8dfcbde6ee5c020acb9a4256c00072"
+      "computedHash": "e349f990ac578a6c68336c3d248b071bd70b0089de2d5db5cf805a440e7af587"
     },
     "diagnosing-bugs": {
       "source": "mattpocock/skills",
@@ -217,14 +217,6 @@
       "sourceType": "github",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "computedHash": "bd82983c105881f6cb0c15e5d029c0d5fca756939b69eebe94e49003069a276f"
-    },
-    "web-design-guidelines": {
-      "source": "vercel-labs/agent-skills",
-      "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
-      "sourceType": "github",
-      "skillPath": "skills/web-design-guidelines/SKILL.md",
-      "computedHash": "4f68ae07187fb0d1fb78c88b503d089da4cf5a9d9625d1f2e425b1590bf96d92",
-      "installMode": "copy"
     },
     "wizard": {
       "source": "mattpocock/skills",
