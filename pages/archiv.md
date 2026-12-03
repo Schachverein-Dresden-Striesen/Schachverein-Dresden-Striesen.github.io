@@ -19,6 +19,8 @@ Historische Dokumente und Erinnerungen aus der langen Vereinsgeschichte.
 
 *Berichte und Ergebnisse vergangener Turniere.*
 
+- [25. September 2026: Open Integration und Jugendopen Integration](/turnierberichte#25-september-2026-open-integration-und-jugendopen-integration)
+
 ## Jugendturniere Archiv
 
 Ergebnisse älterer Jugendturniere auf chess-results.com:

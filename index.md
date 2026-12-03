@@ -11,10 +11,6 @@ sidebar:
   nav: "main"
 ---
 
-## 25. September 2026: Open Integration und Jugendopen Integration
-
-Zum [Turnierbericht der Open Integration](/turnierberichte#25-september-2026-open-integration-und-jugendopen-integration).
-
 ## Trainingszeiten
 
 ### Jugendtraining
