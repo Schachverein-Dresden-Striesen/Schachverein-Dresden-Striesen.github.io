@@ -15,14 +15,6 @@ sidebar:
 
 Zum [Turnierbericht der Open Integration](/turnierberichte#25-september-2026-open-integration-und-jugendopen-integration).
 
-## 22.-23. August 2026: Offene Jugend-Stadtmeisterschaft Dresden
-
-Das Turnier der Jahrgänge **2007 und jünger** hat mit 5 Runden
-am **Samstag 22.08.26 und Sonntag 23.08.26 im Festsaal Rathaus Dresden** stattgefunden.
-
-Ergebnisse der Gruppen: [U8-U10](https://s3.chess-results.com/tnr1478737.aspx?lan=0&art=1&SNode=S0) & [U12](https://s3.chess-results.com/tnr1478747.aspx?lan=0&art=1&SNode=S0) & [U14](https://s2.chess-results.com/tnr1478750.aspx?lan=0&art=1&SNode=S0) & [U16-U20](https://s3.chess-results.com/tnr1478755.aspx?lan=0&art=1&SNode=S0)
-
-
 ## Trainingszeiten
 
 ### Jugendtraining
