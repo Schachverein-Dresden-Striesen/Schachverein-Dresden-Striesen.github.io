@@ -111,7 +111,7 @@ Erfahren Sie mehr über die Förderung von Mädchen im Schachsport:
 
 [→ Bericht: DSJ Mädchenschachkongress 2025](bericht-maedchenschachkongress-2025.md)
 
-Unser Verein wird auch am [**DSJ Mädchenschachkongress 2026**](https://www.deutsche-schachjugend.de/termine/2026/m-kongress/) teilnehmen.
+Unser Verein hat am [**DSJ Mädchenschachkongress 2026**](https://www.deutsche-schachjugend.de/termine/2026/m-kongress/) teilgenommen. [Zum Bericht über den Kongress auf Schachkicker.de](https://schachkicker.de/klein-aber-sehr-fein-der-deutsche-maedchenschachkongress-in-dresden/).
 
 [→ Mädchenschach Webseite des JSBS](https://www.jugendschachbund-sachsen.de/bereiche/maedchenschach.html)
 
