@@ -26,7 +26,7 @@ See [Developer Guide](DEVELOPER.md#qualitätsstandards) for Quality Rules and St
 
 ## Repository skill seam
 
-This seam selects the default. Mandatory checks for every contribution, including agent work, are the [Quality Rules and Style Rules](DEVELOPER.md#qualitätsstandards). `.agents/skills/` stays a broad optional toolkit; leave individual skills in place, including examples written for other stacks.
+This seam selects the default. Mandatory checks for every contribution, including agent work, are the [Quality Rules and Style Rules](DEVELOPER.md#qualitätsstandards). `.agents/skills/` stays a broad optional toolkit; leave individual skills in place, including examples written for other stacks, unless a scoped issue explicitly requests replacing or removing one.
 
 - **Website changes:** content, front matter, layout, Liquid includes, navigation, configuration, assets, and other published-site changes default to the documented Jekyll build and rendered-site inspection in [DEVELOPER.md](DEVELOPER.md). A new test framework or mocks are not required for these changes.
 - **Testable application behavior:** application tests, TDD, and mocks are available when the change introduces behavior and seams that justify them.
