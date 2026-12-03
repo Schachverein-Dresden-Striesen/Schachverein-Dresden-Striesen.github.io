@@ -35,6 +35,8 @@ Freitags 16:30–18:30 Uhr im **Martin-Andersen-Nexö-Gymnasium, Raum 019**
 
 > Aktuelle Terminpläne und Ausschreibungen finden Sie auf der [Jugendseite](/jugend) und unter [Terminpläne](/terminplaene).
 
+Sie suchen ein passendes Schachangebot für Ihr Kind? Auf der [Jugendseite](/jugend) finden Sie die Trainingszeiten. Ob aktuell eine passende Gruppe für 6-Jährige angeboten wird und ein Probetraining möglich ist, erfahren Sie bei den [Jugendspielleitern](/vorstand#jugendspielleiter). Informationen zu Mitgliedsbeitrag und Aufnahme finden Sie unter [Satzungen und Ordnungen](/ordnungen). Dort finden Sie auch den [Aufnahmeantrag](/files/ordnungen/Formular_Aufnahmeantrag.pdf).
+
 ### Vereinsabend
 
 Freitags 16:30–21:30 Uhr im **Manos**, Raum 020  
