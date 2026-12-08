@@ -7,27 +7,7 @@ sidebar:
 
 Herzlich Willkommen bei der Schachjugend Dresden-Striesen!
 
-## Training
-
-### Themen am Freitag, 30.10.2026
-
-- Einsteiger: geschlossene Eröffnungen (1.e4 c6 und 1.e4 e6)
-- Fortgeschrittene: Turmendspiele (eine komplexe Stellung einfach denken)
-
-> Falls ihr individuelle Fragen habt (Welche Eröffnungen, Wie trainier' ich zu Hause?, Was macht man gegen London?, ...), dann könnt ihr jederzeit die **Trainer** anschreiben!
-
-Im Rahmen des Freitagstrainings gibt es ein Schnellschach- und Langschachturnier!
-Siehe auch: [→ Ausschreibungen Jugend](/ausschreibungen#jugendturniere)
-
-Alle Informationen zu Turnieren am Freitag sind im [Terminplan](/files/terminplaene/Terminplan-Jugend-Herbst-2026-08-30.pdf) zu finden.
-
-Informationen zum [Dienstags-](/files/terminplaene/Trainingstermine%20Schach%20Freiraum%20August-Feb2027.pdf) und [Mittwochstraining](/files/terminplaene/Trainingstermine-Schach-Nexoe-2026-09-30.pdf) sind den jeweiligen PDF's gesammelt.
-
 ## Aktuelles
-
-### Einladung zur Jugendversammlung am 09.10.2026
-
-Am 09.10.2026 findet [unsere Jugendversammlung (Einladung+Tagesordnung)](/files/ausschreibungen/Einladung_Jugendversammlung_2026.pdf) statt. Wenn Ihr euch im Jugendvorstand bei der Organisation von kleinen (und großen) Projekten engagieren möchtet, dann meldet euch bei Alexander, Fabian, Philip, Leon, Markus oder Martin! 🙂
 
 ### Jugendmannschaften 2026/27
 
@@ -44,6 +24,20 @@ Die [**U10 Bezirksliga Dresden**](https://loebauer-sv.de/jsbs-bl-u10-dresden-202
 Informationen zur Teilnahme an den Deutschen Meisterschaften:
 
 [→ SV Dresden-Striesen Teilnahmen DVM](https://schach.in/sv-dresden-striesen)
+
+## Ansprechpartner
+
+Fragen zum Jugendtraining und zum Jugendspielbetrieb beantwortet der [Jugendspielleiter Martin Röbke](/vorstand#jugendspielleiter). Weitere Angaben zum [Jugendsprecher Alexander Gläser](/vorstand#jugendsprecher-und-schiedsrichterobmann) finden Sie auf der Vorstandsseite.
+
+## Reguläres Training
+
+{% include jugend-training.html %}
+
+Aktuelle Termine und einmalige Abweichungen finden Sie im [Terminplan](/terminplaene). Informationen zum [Dienstagstraining](/files/terminplaene/Trainingstermine%20Schach%20Freiraum%20August-Feb2027.pdf), [Mittwochstraining](/files/terminplaene/Trainingstermine-Schach-Nexoe-2026-09-30.pdf) und [Freitagsturnierplan](/files/terminplaene/Terminplan-Jugend-Herbst-2026-08-30.pdf) bleiben zusätzlich verfügbar.
+
+## Vereinsordnungen
+
+Die geltenden Vereinsdokumente finden Sie in der [Übersicht der Satzungen und Ordnungen](/ordnungen), darunter die [Jugendordnung](/jugendordnung).
 
 ## Jugendturniere
 
@@ -114,10 +108,6 @@ Erfahren Sie mehr über die Förderung von Mädchen im Schachsport:
 Unser Verein hat am [**DSJ Mädchenschachkongress 2026**](https://www.deutsche-schachjugend.de/termine/2026/m-kongress/) teilgenommen. [Zum Bericht über den Kongress auf Schachkicker.de](https://schachkicker.de/klein-aber-sehr-fein-der-deutsche-maedchenschachkongress-in-dresden/).
 
 [→ Mädchenschach Webseite des JSBS](https://www.jugendschachbund-sachsen.de/bereiche/maedchenschach.html)
-
-## Ansprechpartner
-
-Siehe: Kontakt zu den [Jugendspielleitern](/vorstand#jugendspielleiter) und [Jugendsprecher Alexander](/vorstand#jugendsprecher-und-schiedsrichterobmann).
 
 ---
 
