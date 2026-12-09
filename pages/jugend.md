@@ -9,7 +9,7 @@ Herzlich Willkommen bei der Schachjugend Dresden-Striesen!
 
 ## Training
 
-### Themen am Freitag, 30.10.2026
+### Themen am Freitag
 
 - Einsteiger: Plan gegen 1.d4
 - Fortgeschrittene: Schwächen ausnutzen
