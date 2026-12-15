@@ -7,7 +7,23 @@ sidebar:
 
 Herzlich Willkommen bei der Schachjugend Dresden-Striesen!
 
+## Aktuelles
+
+### Weihnachts-Tandemturnier 2026
+
+Die [Ausschreibung zum Weihnachts-Tandemturnier 18.12.2026 (PDF)](/files/ausschreibungen/Ausschreibung-Weihnachts-Tandemturnier-2026.pdf) enthält alle Informationen zum Turnier.
+
+## Ansprechpartner
+
+Siehe: Kontakt zu den [Jugendspielleitern](/vorstand#jugendspielleiter) und Jugendsprecher Arthur Wolf.
+
 ## Training
+
+### Regelmäßige Trainingszeiten
+
+{% include jugend-trainingszeiten.html %}
+
+Informationen zum [Dienstags-](/files/terminplaene/Trainingstermine%20Schach%20Freiraum%20August-Feb2027.pdf) und [Mittwochstraining](/files/terminplaene/Trainingstermine-Schach-Nexoe-2026-09-30.pdf) sind in den jeweiligen PDFs gesammelt.
 
 ### Themen am Freitag
 
@@ -21,15 +37,13 @@ Siehe auch: [→ Ausschreibungen Jugend](/ausschreibungen#jugendturniere)
 
 Alle Informationen zu Turnieren am Freitag sind im [Terminplan](/files/terminplaene/Terminplan-Jugend-Herbst-2026-08-30.pdf) zu finden.
 
-Informationen zum [Dienstags-](/files/terminplaene/Trainingstermine%20Schach%20Freiraum%20August-Feb2027.pdf) und [Mittwochstraining](/files/terminplaene/Trainingstermine-Schach-Nexoe-2026-09-30.pdf) sind den jeweiligen PDF's gesammelt.
 
-## Aktuelles
 
-### Einladung zur Jugendversammlung am 09.10.2026
+## Satzungen und Ordnungen
 
-Am 09.10.2026 findet [unsere Jugendversammlung (Einladung+Tagesordnung)](/files/ausschreibungen/Einladung_Jugendversammlung_2026.pdf) statt. Wenn Ihr euch im Jugendvorstand bei der Organisation von kleinen (und großen) Projekten engagieren möchtet, dann meldet euch bei Alexander, Fabian, Philip, Leon, Markus oder Martin! 🙂
+Alle Vereinsregelungen und Informationen zur Aufnahme finden Sie in der [Übersicht Satzungen und Ordnungen](/ordnungen).
 
-### Jugendmannschaften 2026/27
+## Jugendmannschaften 2026/27
 
 Hier spielen unsere Jugendmannschaften in der aktuellen Saison:
 
@@ -39,7 +53,7 @@ Die [**U10 Bezirksliga Dresden**](https://loebauer-sv.de/jsbs-bl-u10-dresden-202
 
 *Für Informationen zu den jeweiligen Mannschaftsleitern wenden Sie sich bitte an den Verein.*
 
-### Deutsche Vereinsmeisterschaften
+## Deutsche Vereinsmeisterschaften
 
 Informationen zur Teilnahme an den Deutschen Meisterschaften:
 
@@ -114,10 +128,6 @@ Erfahren Sie mehr über die Förderung von Mädchen im Schachsport:
 Unser Verein hat am [**DSJ Mädchenschachkongress 2026**](https://www.deutsche-schachjugend.de/termine/2026/m-kongress/) teilgenommen. [Zum Bericht über den Kongress auf Schachkicker.de](https://schachkicker.de/klein-aber-sehr-fein-der-deutsche-maedchenschachkongress-in-dresden/).
 
 [→ Mädchenschach Webseite des JSBS](https://www.jugendschachbund-sachsen.de/bereiche/maedchenschach.html)
-
-## Ansprechpartner
-
-Siehe: Kontakt zu den [Jugendspielleitern](/vorstand#jugendspielleiter) und [Jugendsprecher Alexander](/vorstand#jugendsprecher-und-schiedsrichterobmann).
 
 ---
 

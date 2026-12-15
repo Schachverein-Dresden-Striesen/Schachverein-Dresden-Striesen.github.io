@@ -22,6 +22,14 @@ Der Vorstand ist das gewählte Leitungsorgan des Vereins. Er verantwortet die Or
 
 Jugend bezeichnet die Angebote und Aktivitäten für Kinder und Jugendliche im Verein, insbesondere Schul- und Jugendschach.
 
+### Regelmäßige Trainingszeiten
+
+Regelmäßige Trainingszeiten sind die wiederkehrenden Zeiten und Orte, an denen ein Trainingsangebot des Vereins planmäßig stattfindet.
+
+### Einmalige Abweichung
+
+Eine einmalige Abweichung ist eine Änderung für einen einzelnen Trainingstermin gegenüber den regelmäßigen Trainingszeiten. Sie ändert nicht den regelmäßigen Plan.
+
 ### Turnier
 
 Ein Turnier ist eine organisierte Schachveranstaltung mit festem Ablauf, Teilnehmerfeld und Ergebnissen.
