@@ -117,7 +117,7 @@ Unser Verein hat am [**DSJ Mädchenschachkongress 2026**](https://www.deutsche-s
 
 ## Ansprechpartner
 
-Siehe: Kontakt zu den [Jugendspielleitern](/vorstand#jugendspielleiter) und [Jugendsprecher Alexander](/vorstand#jugendsprecher-und-schiedsrichterobmann).
+Siehe: Kontakt zu den [Jugendspielleitern](/vorstand#jugendspielleiter) und [Jugendsprecher Arthur](/vorstand#jugendsprecher).
 
 ---
 

@@ -36,7 +36,11 @@ Der Schachverein Dresden-Striesen e.V. wird von einem engagierten Vorstand gelei
 
 **Markus Weidner**
 
-### Jugendsprecher und Schiedsrichterobmann
+### Jugendsprecher
+
+**Arthur Wolf**
+
+### Schiedsrichterobmann
 
 **Alexander Gläser**
 
