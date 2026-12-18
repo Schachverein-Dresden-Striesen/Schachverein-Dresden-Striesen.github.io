@@ -11,7 +11,7 @@ sidebar:
   nav: "main"
 ---
 
-## Offene Turniere
+## Weihnachtsblitz Freitag 18.12.26 18:30
 
 [Ausschreibung Weihnachtsblitz 18.12.2026](</files/ausschreibungen/20261125 Ausschreibung Weihnachtsblitz.pdf>)
 
