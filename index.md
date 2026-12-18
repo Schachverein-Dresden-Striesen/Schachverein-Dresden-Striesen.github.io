@@ -11,6 +11,10 @@ sidebar:
   nav: "main"
 ---
 
+## Offene Turniere
+
+[Ausschreibung Weihnachtsblitz 18.12.2026](</files/ausschreibungen/20261125 Ausschreibung Weihnachtsblitz.pdf>)
+
 ## Trainingszeiten
 
 ### Jugendtraining
