@@ -22,6 +22,10 @@ Der Vorstand ist das gewählte Leitungsorgan des Vereins. Er verantwortet die Or
 
 Jugend bezeichnet die Angebote und Aktivitäten für Kinder und Jugendliche im Verein, insbesondere Schul- und Jugendschach.
 
+### Jugendspielleiter
+
+Der Jugendspielleiter ist ein Vorstandsmitglied. Seine Hauptaufgabe ist es, Spieler unter 20 Jahren in die Mannschaften und an das Brett zu bringen.
+
 ### Turnier
 
 Ein Turnier ist eine organisierte Schachveranstaltung mit festem Ablauf, Teilnehmerfeld und Ergebnissen.

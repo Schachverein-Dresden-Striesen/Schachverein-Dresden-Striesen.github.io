@@ -162,13 +162,16 @@ Der Schachverein Dresden-Striesen e.V. wird von einem engagierten Vorstand gelei
 
 ### Jugendspielleiter
 
-**Hauptaufgabe:** Durchführung des gesamten Spielbetriebes im Jugendbereich nach den Vorgaben des Terminplanes und des Regelwerkes
+**Hauptaufgabe:** Spieler unter 20 Jahren in Mannschaften und an das Brett bringen
 
 **Verantwortungsbereiche:**
 
 - Vereinsmeisterschaften und -pokalturniere der Jugend
 - Koordination der Teilnahme an Einzel- und Mannschaftsturnieren des Jugendschachbundes Sachsens und des Dresdner Schachbundes
-- Koordination des Übungs- und Trainingsbetriebes
+- Organisieren von Trainings
+- Anleitung der Trainer
+- Veranstalten oder Organisieren der Teilnahme an weiteren Veranstaltungen, z. B. für Neuzugänge oder Interessierte im Stadtviertel
+- Kommunikation mit anderen Jugendspielleitern und übergeordneten Verbänden
 
 **Wichtige Einzelaufgaben:**
 
@@ -179,11 +182,10 @@ Der Schachverein Dresden-Striesen e.V. wird von einem engagierten Vorstand gelei
 - Turniernachbereitung und -auswertung
 - Anleitung und Betreuung der Jugendmannschaftsleiter
 - Integration der Jugendlichen in das Vereinsleben der Erwachsenen
-- Koordinierung des Übungsleiter- und Kooperationswesens
 
 **Zusammenarbeit:** 2. und 1. Vorsitzender, Spielleiter, Jugendtrainer, Schatzmeister, Jugendmannschaftsleiter, Materialwart
 
-**Vertretung:** Jugendtrainer, 2. oder 1. Vorsitzender
+**Vertretung:** 2. Jugendspielleiter, Jugendtrainer, 2. oder 1. Vorsitzender
 
 ### 2. Jugendspielleiter
 
