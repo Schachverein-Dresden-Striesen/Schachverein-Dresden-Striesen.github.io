@@ -25,6 +25,12 @@ Mittwochs 15:30–17:00 Uhr im **Martin-Andersen-Nexö-Gymnasium, Raum 218**
 
 Freitags 16:30–18:30 Uhr im **Martin-Andersen-Nexö-Gymnasium, Raum 019**
 
+Die aktuellen Terminpläne:
+
+- [Dienstagstraining im Freiraum (PDF)](</files/terminplaene/Trainingstermine%20Schach%20Freiraum%20August-Feb2027.pdf>)
+- [Mittwochstraining im Nexö-Gymnasium (PDF)](/files/terminplaene/Trainingstermine-Schach-Nexoe-2026-09-30.pdf)
+- [Freitagstraining (PDF)](/files/terminplaene/Terminplan-Jugend-Herbst-2026-08-30.pdf)
+
 > Aktuelle Terminpläne und Ausschreibungen finden Sie auf der [Jugendseite](/jugend) und unter [Terminpläne](/terminplaene).
 
 Sie suchen ein passendes Schachangebot für Ihr Kind? Auf der [Jugendseite](/jugend) finden Sie die Trainingszeiten. Ob aktuell eine passende Gruppe für 6-Jährige angeboten wird und ein Probetraining möglich ist, erfahren Sie bei den [Jugendspielleitern](/vorstand#jugendspielleiter). Informationen zu Mitgliedsbeitrag und Aufnahme finden Sie unter [Satzungen und Ordnungen](/ordnungen). Dort finden Sie auch den [Aufnahmeantrag](/files/ordnungen/Formular_Aufnahmeantrag.pdf).
