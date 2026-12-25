@@ -10,7 +10,13 @@ Default triage labels are used: `needs-triage`, `needs-info`, `ready-for-agent`,
 
 ## Domain docs
 
-Single-context layout: root `GLOSSARY.md` and `docs/adr/` are the reference docs for domain language and decisions. See [`docs/agents/domain.md`](docs/agents/domain.md).
+For domain-affecting work, read [`docs/agents/domain.md`](docs/agents/domain.md), the relevant glossary terms and ADRs. Check them against the website and issue evidence; flag conflicting or unclear terminology.
+
+## Context and decisions
+
+- Inspect the files, issues, and existing decisions relevant to the task. State consequential gaps or limits in the evidence.
+- Reuse prior answers and research. Do not ask the user to confirm a settled decision unless new evidence conflicts with it; batch genuinely unresolved questions.
+- Apply relevant established practices. Consult authoritative sources when the task depends on time-sensitive or uncertain guidance, and surface conflicts with repository conventions.
 
 ## Repository context
 
